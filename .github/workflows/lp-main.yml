@@ -17,7 +17,7 @@ jobs:
     with:
       name: portfolio
       harborProject: "private"
-      harborUser: "robot$kigawa-net"
+      harborUser: "robot$forgejo-ci"
       dockerFile: './Dockerfile'
       context: './'
       manifestFile: "./lp/main/lp.yml"
